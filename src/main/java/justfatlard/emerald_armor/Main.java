@@ -18,9 +18,12 @@ import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.equipment.EquipmentAssets;
 
 import java.util.Map;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class Main implements ModInitializer {
 	public static final String MOD_ID = "emerald-armor-justfatlard";
+	private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	private static final TagKey<Item> REPAIR_TAG = TagKey.create(
 		Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID, "emerald_armor_repair_items")
@@ -102,7 +105,7 @@ public class Main implements ModInitializer {
 			entries.accept(EMERALD_BOOTS);
 		});
 
-		System.out.println("[emerald-armor] Loaded emerald-armor (server-side with Pandorical)");
+		LOGGER.info("Loaded emerald-armor (server-side with Pandorical)");
 
 		// Guarded, and the guard is why the call sits behind its own class: naming a
 		// village-quests type here would load it whether or not that mod is installed.
