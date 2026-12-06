@@ -3,6 +3,9 @@
     "Armor made out of emerald blocks: diamond's protection, a little more durability, and twice its enchantability."
   ],
   "versions": {
+    "2.1.7": [
+      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+    ],
     "2.1.6": [
       "Logs through the mod's SLF4J logger, as the rest of the suite does, rather than printing to stdout.",
       "A mod menu icon: an emerald chestplate with its helmet over the shoulder, on dark deepslate, the rock emerald is mined from."
