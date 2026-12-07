@@ -3,6 +3,9 @@
     "Armor made out of emerald blocks: diamond's protection, a little more durability, and twice its enchantability."
   ],
   "versions": {
+    "2.1.8": [
+      "The demo's guide is Armorer as a villager, where npcd is installed."
+    ],
     "2.1.7": [
       "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
     ],
