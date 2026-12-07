@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Armorer", "disguise": "minecraft:villager" },
     "name": "Emerald Armor",
     "icon": "emerald-armor-justfatlard:emerald_chestplate",
     "about": [
