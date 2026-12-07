@@ -1,10 +1,10 @@
 # Emerald Armor
 
-A Fabric mod that adds armor made from emerald blocks.
+A Fabric mod that adds armor made from emerald blocks: diamond's protection, a little more durability, and twice diamond's enchantability.
 
 ## Features
 
-Emerald armor is crafted from emerald blocks and is comparable to diamond armor with some differences.
+Emerald armor matches diamond point for point in defense and toughness. It lasts a little longer, and takes enchantments twice as well.
 
 ### Armor Stats
 
