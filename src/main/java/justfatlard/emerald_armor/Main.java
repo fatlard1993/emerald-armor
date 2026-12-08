@@ -11,8 +11,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.equipment.EquipmentAssets;
@@ -54,10 +55,6 @@ public class Main implements ModInitializer {
 		return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID, name));
 	}
 
-	private static final ResourceKey<CreativeModeTab> COMBAT_TAB = ResourceKey.create(
-		Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath("minecraft", "combat")
-	);
-
 	public static final Item EMERALD_HELMET = new EmeraldArmorItem(
 		new Item.Properties()
 			.setId(keyOf("emerald_helmet"))
@@ -98,12 +95,9 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.ITEM, keyOf("emerald_leggings"), EMERALD_LEGGINGS);
 		Registry.register(BuiltInRegistries.ITEM, keyOf("emerald_boots"), EMERALD_BOOTS);
 
-		CreativeModeTabEvents.modifyOutputEvent(COMBAT_TAB).register(entries -> {
-			entries.accept(EMERALD_HELMET);
-			entries.accept(EMERALD_CHESTPLATE);
-			entries.accept(EMERALD_LEGGINGS);
-			entries.accept(EMERALD_BOOTS);
-		});
+		// Diamond's defence with more durability, below netherite, so straight after the diamond set
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(output ->
+			output.insertAfter(Items.DIAMOND_BOOTS, EMERALD_HELMET, EMERALD_CHESTPLATE, EMERALD_LEGGINGS, EMERALD_BOOTS));
 
 		LOGGER.info("Loaded emerald-armor (server-side with Pandorical)");
 
