@@ -3,6 +3,10 @@
     "Armor made out of emerald blocks: diamond's protection, a little more durability, and twice its enchantability."
   ],
   "versions": {
+    "2.1.9": [
+      "The short description says what the armor is worth against diamond.",
+      "The emerald armour sits straight after the diamond set in the Combat tab, not at the end of it."
+    ],
     "2.1.8": [
       "The demo's guide is Armorer as a villager, where npcd is installed."
     ],
