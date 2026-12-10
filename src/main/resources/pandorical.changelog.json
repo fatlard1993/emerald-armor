@@ -3,6 +3,9 @@
     "Armor made out of emerald blocks: diamond's protection, a little more durability, and twice its enchantability."
   ],
   "versions": {
+    "2.1.11": [
+      "Emerald armor chimes like a crystal in a Pandorical player's steps with richer ambience on, instead of sounding like diamond."
+    ],
     "2.1.10": [
       "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
     ],
