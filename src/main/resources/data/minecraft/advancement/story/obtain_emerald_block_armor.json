@@ -1,25 +1,65 @@
 {
   "parent": "minecraft:story/iron_tools",
   "display": {
-    "icon": { "id": "minecraft:emerald_block" },
-    "title": { "text": "Emerald Excellence" },
-    "description": { "text": "Obtain an emerald block to craft emerald armor" },
+    "icon": {
+      "id": "emerald-armor-justfatlard:emerald_chestplate"
+    },
+    "title": {
+      "text": "Emerald Excellence"
+    },
+    "description": {
+      "text": "Craft a piece of emerald armor"
+    },
     "hidden": true
   },
   "criteria": {
-    "has_emerald_block": {
+    "has_emerald_helmet": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "items": "minecraft:emerald_block" }]
+        "items": [
+          {
+            "items": "emerald-armor-justfatlard:emerald_helmet"
+          }
+        ]
+      }
+    },
+    "has_emerald_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emerald-armor-justfatlard:emerald_chestplate"
+          }
+        ]
+      }
+    },
+    "has_emerald_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emerald-armor-justfatlard:emerald_leggings"
+          }
+        ]
+      }
+    },
+    "has_emerald_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emerald-armor-justfatlard:emerald_boots"
+          }
+        ]
       }
     }
   },
-  "rewards": {
-    "recipes": [
-      "emerald-armor-justfatlard:emerald_helmet",
-      "emerald-armor-justfatlard:emerald_chestplate",
-      "emerald-armor-justfatlard:emerald_leggings",
-      "emerald-armor-justfatlard:emerald_boots"
+  "requirements": [
+    [
+      "has_emerald_helmet",
+      "has_emerald_chestplate",
+      "has_emerald_leggings",
+      "has_emerald_boots"
     ]
-  }
+  ]
 }
