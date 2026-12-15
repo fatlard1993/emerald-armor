@@ -1,8 +1,8 @@
 # Emerald Armor
 
-A Fabric mod that adds armor made from emerald blocks: diamond's protection, a little more durability, and twice diamond's enchantability.
+Armor of emerald blocks: diamond's protection, a little more durability, and twice diamond's enchantability, for a set worth enchanting.
 
-## Features
+## The set
 
 Emerald armor matches diamond point for point in defense and toughness. It lasts a little longer, and takes enchantments twice as well.
 
@@ -19,12 +19,7 @@ Emerald armor matches diamond point for point in defense and toughness. It lasts
 | Base Durability | 37 | 33 |
 | Enchantability | 20 | 10 |
 
-**Highlights:**
-- Higher durability than diamond
-- Same protection as diamond
-- Twice diamond's enchantability
 - Repairable with emerald blocks
-- Added to the vanilla Combat creative tab
 - Crafted from emerald blocks (expensive but renewable via villager trading)
 - Takes armor trims at the smithing table, shown on the icon as well as when worn
 
@@ -37,10 +32,6 @@ Emerald armor matches diamond point for point in defense and toughness. It lasts
 
 Standard armor crafting patterns using **Emerald Blocks** instead of ingots.
 
-## Pandorical
-
-Emerald Armor goes on the server only, and **Pandorical is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
-
 ## What the village makes of it
 
 With [village-quests](https://github.com/fatlard1993/village-quests) installed, a village whose entire economy is emeralds gets to look at somebody wearing two hundred and sixteen of them, and is not moved. That mod's argument is that standing cannot be bought, so the most expensive thing anyone has ever worn through town buys exactly nothing, and nobody is rude about it either. They are tradespeople looking at a material.
@@ -49,10 +40,16 @@ The armorer has priced it out and will tell you it stops what diamond stops, not
 
 Emerald tools are noticed too, by registry id, so the toolsmith has something to say when one is in your hand and nothing to say when [emerald-tools](https://github.com/fatlard1993/emerald-tools) is not installed.
 
-## Development
+## For server owners
+
+### Pandorical
+
+Emerald Armor goes on the server only, and **Pandorical is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
+
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
