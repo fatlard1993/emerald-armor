@@ -8,7 +8,7 @@ Armor of emerald blocks: diamond's protection, a little more durability, and twi
 
 Emerald armor matches diamond point for point in defense and toughness. It lasts a little longer, and takes enchantments twice as well.
 
-### Armor Stats
+### Armor stats
 
 | Stat | Emerald | Diamond |
 |------|---------|---------|
@@ -22,17 +22,14 @@ Emerald armor matches diamond point for point in defense and toughness. It lasts
 | Enchantability | 20 | 10 |
 
 - Repairable with emerald blocks
-- Crafted from emerald blocks (expensive but renewable via villager trading)
 - Takes armor trims at the smithing table, shown on the icon as well as when worn
-
-## Screenshots
 
 ![Emerald Armor](img.png)
 ![Emerald Armor on Player](img2.png)
 
 ## Crafting
 
-Standard armor crafting patterns using **Emerald Blocks** instead of ingots.
+The usual armor shapes, with **emerald blocks** where the ingots go: twenty-four for a full set, expensive but renewable through villager trading.
 
 ## What the village makes of it
 
@@ -40,13 +37,13 @@ With [village-quests](https://github.com/fatlard1993/village-quests) installed, 
 
 The armorer has priced it out and will tell you it stops what diamond stops, not a point more, and that the only honest reason to own it is that it takes an enchantment about twice as well. The cleric has buried people who owned less than one of your sleeves. The farmer's wheat does not care.
 
-Emerald tools are noticed too, by registry id, so the toolsmith has something to say when one is in your hand and nothing to say when [emerald-tools](https://github.com/fatlard1993/emerald-tools) is not installed.
+Emerald tools are noticed too: the toolsmith has something to say when one is in your hand, and nothing to say when [emerald-tools](https://github.com/fatlard1993/emerald-tools) is not installed.
 
 ## For server owners
 
 ### Pandorical
 
-Emerald Armor goes on the server only, and **Pandorical is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
+Emerald Armor goes on the server only, with [Fabric API](https://modrinth.com/mod/fabric-api) beside it, and **[Pandorical](https://github.com/fatlard1993/pandorical) is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
 
 ### Development
 
