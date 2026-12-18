@@ -4,6 +4,8 @@
 
 Armor of emerald blocks: diamond's protection, a little more durability, and twice diamond's enchantability, for a set worth enchanting.
 
+![A full set of emerald armor worn on an armor stand before a wall of emerald blocks](screenshots/worn.jpg)
+
 ## The set
 
 Emerald armor matches diamond point for point in defense and toughness. It lasts a little longer, and takes enchantments twice as well.
@@ -24,8 +26,7 @@ Emerald armor matches diamond point for point in defense and toughness. It lasts
 - Repairable with emerald blocks
 - Takes armor trims at the smithing table, shown on the icon as well as when worn
 
-![Emerald Armor](img.png)
-![Emerald Armor on Player](img2.png)
+![The four pieces, helmet, chestplate, leggings and boots, each in an item frame on a wall of emerald blocks](screenshots/pieces.jpg)
 
 ## Crafting
 
