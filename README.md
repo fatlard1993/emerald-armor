@@ -1,6 +1,6 @@
 # Emerald Armor
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/emerald-armor"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/emerald-armor"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Armor of emerald blocks: diamond's protection, a little more durability, and twice diamond's enchantability, for a set worth enchanting.
 
