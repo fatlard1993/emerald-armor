@@ -108,68 +108,62 @@ public final class EmeraldRemarks {
 
 	/** "the whole set", or "that helmet", because the specific thing is the funnier thing. */
 	private static String much(Worn worn) {
-		if (worn.fullSet()) return "the whole set";
-		if (worn.pieces() > 1) return "that much of it";
+		if (worn.fullSet()) return "a full set of it";
+		if (worn.pieces() > 1) return "what you've got on";
 		if (worn.pieces() == 1) return "that piece";
 		return "that tool";
 	}
 
 	public static void register() {
 		topics("armorer", List.of(
-			new Topic("ea_protection", 0, false, "What do you make of what I'm wearing?", worn ->
-				node("Professionally? It will stop what diamond stops. Not a point more. I have sat with the numbers because "
-						+ "people keep asking me, and " + much(worn) + " protects you exactly as well as the stuff you can dig up.",
+			new Topic("ea_protection", 0, false, "Is emerald armor any good?", worn ->
+				node("It stops exactly as much damage as diamond armor does. People ask me that a lot. So " + much(worn) + " protects you just as well as diamond would.",
 					"Good to know.",
 					then("Then why would anyone make it?",
-						close("Because it takes an enchantment about twice as well as diamond does, and that is the whole answer. "
-								+ "If you were going to put something good on it, it was worth it. If you were not, you are wearing "
-								+ "a wall's worth of shopping.",
-							"I'll put something good on it.")),
-					then("It's more durable, at least.",
-						close("By a hair. Four in thirty-something. You will notice that the day after you notice nothing else.",
+						close("Because it's much better for enchanting than diamond, so you get better enchantments from the "
+							+ "table. If you're going to enchant it, it's worth making. If you're not, diamond does "
+							+ "the same job.",
+							"I'll enchant it, then.")),
+					then("It lasts longer, at least.",
+						close("Only a little longer. You'd hardly notice the difference.",
 							"A hair, then.")))),
 
-			new Topic("ea_cost", 20, false, "Do you know what this cost?", worn ->
-				node("Twenty-four blocks for a full set, so a bit over two hundred emeralds all told. I know because I priced it "
-						+ "out the first week somebody wore one through here, out of professional curiosity and a bit of spite.",
+			new Topic("ea_cost", 20, false, "Do you know what emerald armor costs?", worn ->
+				node("A full set takes 24 blocks of emerald, which is 216 emeralds. I worked it out the first time I saw "
+					+ "somebody wearing it.",
 					"That's about right.",
-					then("Was it worth it?",
-						close("You are asking a man who works in iron whether two hundred emeralds was worth it. "
-								+ "*goes back to the bench* It is very fine work. I would not have made it.",
-							"Fair."))))));
+					then("Do you think it's worth it?",
+						close("It's too expensive for me, because I work with iron. But it's very well made, and it takes "
+							+ "enchantments well.",
+							"Thank you."))))));
 
 		topics("toolsmith", List.of(
-			new Topic("ea_tool", 0, true, "Have you seen one of these before?", worn ->
-				node("Once or twice. Cuts like diamond, hits like diamond. Lasts longer, I will give it that, "
-						+ "but a longer life doing the same work is still the same work.",
-					"It does the job.",
-					then("So it's not worth making?",
-						close("I did not say that. Put it on the table and it takes an enchantment like nothing else you will "
-								+ "carry. That is not a little. That is the only reason the thing exists and half the people "
-								+ "holding one have not worked it out.",
-							"Noted."))))));
+			new Topic("ea_tool", 0, true, "Have you seen an emerald tool before?", worn ->
+				node("I've seen a few. They're as fast as diamond ones and hit just as hard, and they last a bit longer.",
+					"It works well.",
+					then("So is it worth making?",
+						close("Yes, if you enchant it. You get better enchantments on emerald than on diamond. If you don't, a "
+							+ "diamond one is nearly as good and costs less.",
+							"I'll enchant it, then."))))));
 
 		topics("cleric", List.of(
-			new Topic("ea_wearing", 15, false, "Does it bother you, what I'm wearing?", worn ->
-				node("No. Should it? *looks properly* It is very green. I have buried people who owned less than one of "
-						+ "your sleeves, and I do not think that is your doing or your fault.",
-					"That's a lot to sit with.",
-					then("It doesn't seem to impress anyone here.",
-						close("What would it impress us into? We are not for sale and neither is what you have got with us. "
-								+ "You could take " + much(worn) + " off in the square and be the same person to me. "
-								+ "That is not a criticism. It is rather the nicest thing I know how to say.",
-							"I'll take it as one."))))));
+			new Topic("ea_wearing", 15, false, "Is it wrong to wear emeralds?", worn ->
+				node("Not at all. You came by them honestly, I hope! It's very green, and it suits you. A lot of people here "
+					+ "have never owned that many emeralds.",
+					"I came by them honestly.",
+					then("Nobody here seems impressed by it.",
+						close("We like you for how you treat us, not for what you wear. If you took " + much(worn) + " off, I'd think just as well of you.",
+							"That's kind of you."))))));
 
 		LOGGER.info("Registered emerald remarks with Village Quests");
 
 		topics("farmer", List.of(
-			new Topic("ea_plain", 0, false, "You've not said anything about the armour.", worn ->
-				node("Was I meant to? *goes back to it* It is green and it is on you and my wheat does not care either way.",
-					"Fair enough.",
-					then("Most people say something.",
-						close("Most people are not stood in a field at this hour. I will tell you what I told the last one: "
-								+ "if you fall in the ditch wearing " + much(worn) + ", you will go down the same as anybody.",
-							"I'll mind the ditch."))))));
+			new Topic("ea_plain", 0, false, "Do you like my armor?", worn ->
+				node("It's very shiny! I can see you coming from the other side of the field.",
+					"Thank you.",
+					then("Would you wear it?",
+						close("Not for farming. I'd be frightened of losing it. And if you jumped on my crops in " + much(worn) + ", you'd still squash them.",
+							"I'll stay off the crops."))))));
 	}
 
 	/**
@@ -183,7 +177,7 @@ public final class EmeraldRemarks {
 				// Taken off between the screen opening and the click, which is a
 				// thing people do, and there is nothing to talk about now.
 				if (!seen.any()) {
-					return DialogueRegistry.Reply.of("*looks at where it was* ...You have taken it off. Never mind me.")
+					return DialogueRegistry.Reply.of("Oh, you've taken the emerald off. Never mind.")
 						.walkAway("Never mind.");
 				}
 				return reply(topic.opening().build(seen));
