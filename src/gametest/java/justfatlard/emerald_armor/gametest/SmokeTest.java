@@ -1,8 +1,12 @@
 package justfatlard.emerald_armor.gametest;
 
+import justfatlard.emerald_armor.Main;
+import justfatlard.pandorical.gametest.CreativePlacing;
 import justfatlard.pandorical.gametest.Smoke;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Items;
 
 /**
  * This mod loads, its mixins bind, and a world comes up with it installed.
@@ -14,9 +18,14 @@ import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
  * worth watching for.
  */
 public final class SmokeTest implements FabricClientGameTest {
+	private static final String MOD_ID = "emerald-armor-justfatlard";
 
 	@Override
 	public void runTest(ClientGameTestContext context) {
-		Smoke.run(context, "emerald-armor-justfatlard");
+		Smoke.run(context, "emerald-armor-justfatlard", session -> {
+			CreativePlacing.check(session, MOD_ID)
+				.after(CreativeModeTabs.COMBAT, Items.DIAMOND_BOOTS, Main.EMERALD_HELMET, Main.EMERALD_CHESTPLATE, Main.EMERALD_LEGGINGS, Main.EMERALD_BOOTS)
+				.verify();
+		});
 	}
 }
